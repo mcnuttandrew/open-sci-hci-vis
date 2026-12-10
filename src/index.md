@@ -30,17 +30,197 @@ The central learning objective in this course is: at the end of the course stude
 
 # Schedule
 
-For each class, there will be some assigned reading that you should do before class. Classes will involve discussions of the readings (with some exceptions, such as for presentation), so it is important that you do the readings. The reading list is still to be determined, but to get a flavor for the kinds of things we'll read
+For each class, there will be some assigned reading that you should do before class. Classes will involve discussions of the readings (with some exceptions, such as for presentation), so it is important that you do the readings. Each reading should be accompanied by a written discussion/summary of that reading. A good way to approach this is by answering: what did you learn? what did you like? what did you dislike? What questions would you like to discuss? (In bullet points is fine)
 
-- Sorting things out
-- Science in Action
-- A Manifesto for Reproducible Science
+## Week 1
+
+_Tuesday_, Jan 5
+
+Welcome, goal setting, course outline
+
+_Thursday_, Jan 7
+
+- Why Most Published Research Findings Are False Ioannidis
+- A Manifesto for Reproducible Science, Nosek
+
+## Week 2
+
+_Tuesday_, Jan 12
+
+- Open Science: One Term, Five Schools of Thought.
+- Estimating the Reproducibility of Psychological Science. OSC
+
+_Thursday_, Jan 14
+
+- RepliCHI - CHI should be replicating and validating results more: discuss
+- [The Role of HCI in Reproducible Science: Understanding, Supporting and Motivating Core Practices](https://research-portal.uu.nl/ws/files/235993479/3290607.3312905.pdf)
+- [You Can't Publish Replication Studies (and How to Anyways)](https://arxiv.org/pdf/1908.08893)
+
+## Week 3
+
+_Tuesday_, Jan 19
+
+- Replication and theory development in organizational science: A critical realist perspective
 - Context is Key for Reproducibility of Empirical Studies in Human-Computer Interaction
-- Increasing the Transparency of Research Papers with Explorable Multiverse Analyses
-- An Empire Built on Sand: Reexamining What We Think We Know About Visualization
+- Beyond Advocacy: A Design Space for Replication-Related Studies -> Replication Studies: Not Just a Copy
+
+_Thursday_, Jan 21
+
+- The replicability crisis and public trust in psychological science
+- Skipping the Replication Crisis in Visualization: Threats to Study Validity and How to Address Them: Position Paper
+
+Also interesting
+
+- Replication crisis or an opportunity to improve scientific production?
+
+## Week 4
+
+_Tuesday_, Jan 26
+
+- Structure of scientific revolutions, some chapters TBD
+
+_Thursday_, Jan 28
+
+- Data feminism Chapter 1
+- Navigating Open Science as Early Career Feminist Researchers
+
+## Week 5
+
+_Tuesday_, Feb 2
+
+- Philosophy of science and the replicability crisis
+- Rethinking Reproducibility as a Criterion for Research Quality Leonelli
+
+_Thursday_, Feb 4
+
+- [Revibing Code from Papers: Reimplementing HCI Artifacts](https://arxiv.org/abs/2608.00450v2)
+- [ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences](https://arxiv.org/abs/2602.11354)
+
+## Week 6
+
+_Tuesday_, Feb 9
+
+- The Systems Paper is Dead. Long Live the Systems Paper.
+- Artificial Intelligence and Illusions of Understanding in Scientific Research
+- The Last Human-Written Paper: Agent-Native Research Artifacts
+
+_Thursday_, Feb 11
+
+- The Illusion of Artificial Inclusion
+- Simulacrum of stories: Examining large language models as qualitative research participants
+
+Interesting additional context
+
+- Executable Human Study Programs with Silicon Participants
+- Emulating aggregate human choice behavior and biases with GPT conversational agent
+- Evaluating Large Language Models in Generating Synthetic HCI Research Data: A Case Study
+
+# Spring Break
+
+No class
+
+## Week 7
+
+_Tuesday_, Feb 23
+
+- [SweetPea: A standard language for factorial experimental design](https://link.springer.com/article/10.3758/s13428-021-01598-2)
+- [PLanet: Formalizing and Analyzing Assignment Procedures in the Design of Experiments](https://arxiv.org/pdf/2505.09094)
+- [Helical: A High Level Language Framework for Specifying Hypotheses and Experiments](https://par.nsf.gov/servlets/purl/10636038)
+
+_Thursday_, Feb 25
+
+- [Touchstone2: An Interactive Environment for Exploring Trade-offs in HCI Experiment Design](https://hal.science/hal-02127273/file/Touchstone2%20CHI19%20author's%20version.pdf)
+- [How Do Researchers Manage Visualization Experiment Stimuli?](https://arxiv.org/pdf/2607.26443)
+
+## Week 8
+
+_Tuesday_, Mar 2
+
+- [Living Papers: A Language Toolkit for Augmented Scholarly Communication](https://idl.cs.washington.edu/files/2023-LivingPapers-UIST.pdf)
+- Jacquard Version control and provenance for empirical research
+
+Also interesting
+
+- https://distill.pub/2021/distill-hiatus/
+
+_Thursday_, Mar 4
+
+- HARK No More: On the Preregistration of CHI Experiments
+- Preregistration Is Hard, And Worthwhile. Trends in Cognitive Sciences. B. A. Nosek et al. (2019)
+- Is Preregistration Worthwhile?. Trends in Cognitive Sciences B. A. Nosek et al. (2019)
+
+Also interesting
+
+- Registered Reports A Method to Increase the Credibility of Published Results
+
+## Week 9
+
+_Tuesday_, Mar 9
+
 - Exploring positionality in HCI: Perspectives, trends, and challenges
-- Beyond Advocacy: A Design Space for Replication-Related Studies
+  (Andrew may be out)
+
+_Thursday_, Mar 11
+
+- Considering Contributor Roles in Visualization and HCI Research
+- Authorship Versus Contributorship in Scientific Articles: Considering COPE Principles and the CRediT Taxonomy
+
+## Week 10
+
+_Tuesday_, Mar 16
+Project proposals
+
+_Thursday_, Mar 18
+
+- DORA's declaration; do the dora class if you have time
+- [Past, Present, and Future of Citation Practices in HCI](https://dl.acm.org/doi/full/10.1145/3706598.3713556)
+- [Braving citational justice in human-computer interaction](https://static1.squarespace.com/static/59f549a3b7411c736b42936a/t/617ea9cc055cbd11a1a2af84/1635690971097/Citational+Justice.pdf)
+
+## Week 11
+
+_Tuesday_, Mar 23 [to adjust]
+
+- The FAIR Guiding Principles for scientific data management and stewardship
+- The Politics and Poetics of Infrastructure
+- Steps Toward an Ecology of Infrastructure
+
+Also
+
 - Troubling Collaboration: Matters of Care for Visualization Design Study
+
+_Thursday_, Mar 25
+
+- Increasing the Transparency of Research Papers with Explorable Multiverse Analyses
+- [What is a multiverse good for anyway?](https://www.psyarxiv.org/preprint/37g29/v1)
+  https://statmodeling.stat.columbia.edu/2026/02/12/what-a-multiverse-good-for-anyway/
+
+## Week 12
+
+_Tuesday_, Mar 30
+
+- Badges to Acknowledge Open Practices: A Simple, Low-Cost, Effective Method for Increasing Transparency
+- The State of Reproducibility Stamps for Visualization Research Papers
+
+_Thursday_, Apr 1
+
+- Class cancelled, VIS/UIST deadline
+
+## Week 13
+
+_Tuesday_, Apr 6
+TBD
+
+_Thursday_, Apr 8
+TBD
+
+## Week 14
+
+_Tuesday_, Apr 13
+TBD
+
+_Thursday_, Apr 15
+
+Final Project Presentations
 
 In addition, in the interest of transparency, you can see the [prep.md](https://github.com/mcnuttandrew/open-sci-hci-vis/blob/main/prep.md) file for the current mullings on the the class.
 
@@ -50,12 +230,10 @@ The set of assignments in the class are still in flight, but generally it will h
 
 - Project (50%): Students will complete a replication of a study relevant to their field. This staged assignment will involve a series of milestones (e.g., proposal, check in, write up, presentation). Depending on the specific study, this might involve rebuilding the stimuli and running that protocol with new participants.
 - Participation / reading (50%): For each class that has required readings students will be expected submit reading summaries. For some classes there will be specific exercises (as an example, go [revibe something](https://dl.acm.org/doi/10.1145/3830398.3830627)) which may stand in for readings.
-<!-- - Data Replication (10%): Students will complete a replication of an existing study that involves acquiring and re-running existing data from that study. The model for this assignment is the [replication games initiative](https://www.nature.com/articles/d41586-023-02997-5).
-- Open Science Hazards Presentations / Test (10%): In groups or individually students will present on one of a predefined list of scientific hazards (such as the texas sharp shooter fallacy), after which there will be a test on identifying the usage of fallacies
-- ReVISit tutorial (5%): to provide a set of tools and materialized concepts students will put together and deploy a working [reVISit](https://revisit.dev/) experiment.
-- Reading responses (25%): For each class that has required readings students will be expected submit reading summaries. -->
 
-<!-- Specific rubrics will be made available for each of these assignments. Grades may be curved depending on class performance. -->
+# Attendance
+
+This course is primarily discussion based
 
 # Policies
 
