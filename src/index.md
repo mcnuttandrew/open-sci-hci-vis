@@ -279,7 +279,9 @@ This course is primarily discussion based and so, accordingly, students are expe
 
 Policies for this course and expectations of students will be in accordance with UBC policies (e.g., disability, inclusion) and expectations more generally. Here are listed some specific additional policies relevant to the course.
 
-Assignments operate on a soft/hard deadline schedule. Each assignment has a deadline, for which students should aim to submit the relevant work (soft deadline). However, each assignment may be submitted up to a week late with no penalty, after which no credit will be available (hard deadline). The exception to this policy is for readings which must be submitted by 7am before class (so that I might read them on the bus).
+<!-- Assignments operate on a soft/hard deadline schedule. Each assignment has a deadline, for which students should aim to submit the relevant work (soft deadline). However, each assignment may be submitted up to a week late with no penalty, after which no credit will be available (hard deadline). The exception to this policy is for  -->
+
+Readings which must be submitted by 7am before class (so that I might read them on the bus).
 
 Cheating is taken very seriously and students must be careful not to collaborate on assignments unless otherwise noted. Submissions are routinely checked by the course staff for signs of unauthorized collaboration. A student found cheating may incur penalities up to failing the entire course. Note: self-plagiarism is plagiarism, turning in work completed in other courses is viewed as plagiarism.
 
