@@ -18,19 +18,21 @@ The central learning objective in this course is: at the end of the course stude
 **Instructor**: [Andrew McNutt](https://www.mcnutt.in/)  
 **Contact**: mcnutt@cs.ubc.ca  
 **Class**: 9:30 to 11:00 a.m. Tuesday/Thursday  
-**Course forum**: TBD  
 **Office Hours**: TBD
 
 ## FAQ
 
 - **How do I hear about course updates?** You'll get an email
-- **How do I get in touch with the course staff?** Use the course forum
 - **How do I get grades?** You'll be emailed periodically
+- **How do I get in touch with the course staff?** Email
+- **How do I submit stuff?** Email
 - **Can I take this class if i'm not in cs?** While this course is generally focused on HCI/Vis, it is also structured in such a way as to be relevant to anyone with an interest in open science and reproducibility. Prior experience with HCI or Vis (or anything human related really) is preferred, but not specifically necessary.
 
 # Schedule
 
 For each class, there will be some assigned reading that you should do before class. Classes will involve discussions of the readings (with some exceptions, such as for presentation), so it is important that you do the readings. Each reading should be accompanied by a written discussion/summary of that reading. A good way to approach this is by answering: what did you learn? what did you like? what did you dislike? What questions would you like to discuss? (In bullet points is fine)
+
+**Schedule subject to change**
 
 ## Week 1
 
@@ -38,73 +40,121 @@ _Tuesday_, Jan 5
 
 Welcome, goal setting, course outline
 
-_Thursday_, Jan 7
+_Thursday: The crisis_, Jan 7
 
-- Why Most Published Research Findings Are False Ioannidis
-- A Manifesto for Reproducible Science, Nosek
-
-## Week 2
-
-_Tuesday_, Jan 12
-
-- Open Science: One Term, Five Schools of Thought.
+- [Why Most Published Research Findings Are False](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124) Ioannidis
 - Estimating the Reproducibility of Psychological Science. OSC
-
-_Thursday_, Jan 14
-
-- RepliCHI - CHI should be replicating and validating results more: discuss
-- [The Role of HCI in Reproducible Science: Understanding, Supporting and Motivating Core Practices](https://research-portal.uu.nl/ws/files/235993479/3290607.3312905.pdf)
-- [You Can't Publish Replication Studies (and How to Anyways)](https://arxiv.org/pdf/1908.08893)
-
-## Week 3
-
-_Tuesday_, Jan 19
-
-- Replication and theory development in organizational science: A critical realist perspective
-- Context is Key for Reproducibility of Empirical Studies in Human-Computer Interaction
-- Beyond Advocacy: A Design Space for Replication-Related Studies -> Replication Studies: Not Just a Copy
-
-_Thursday_, Jan 21
-
-- The replicability crisis and public trust in psychological science
-- Skipping the Replication Crisis in Visualization: Threats to Study Validity and How to Address Them: Position Paper
 
 Also interesting
 
+- The replicability crisis and public trust in psychological science
+
+## Week 2
+
+_Tuesday: Meaning of open science_, Jan 12
+
+- [Open Science: One Term, Five Schools of Thought](https://library.oapen.org/bitstream/handle/20.500.12657/28008/1/2014_Book_OpeningScience.pdf).
+- [A Manifesto for Reproducible Science](https://www.nature.com/articles/s41562-016-0021) Munafò et al
+
+Also interesting
+
+- [Open Science and Closed Science: Tradeoffs in a Democracy](https://journals.sagepub.com/doi/pdf/10.1177/016224398501000211)
 - Replication crisis or an opportunity to improve scientific production?
+
+_Thursday: HCI Vis and Repro/replication_, Jan 14
+
+- [The Role of HCI in Reproducible Science: Understanding, Supporting and Motivating Core Practices](https://research-portal.uu.nl/ws/files/235993479/3290607.3312905.pdf)
+- Skipping the Replication Crisis in Visualization: Threats to Study Validity and How to Address Them: Position Paper
+- [You Can't Publish Replication Studies (and How to Anyways)](https://arxiv.org/pdf/1908.08893)
+
+Also interesting
+
+- Is Once Enough? On the Extent and Content of Replications in Human-Computer Interaction
+- RepliCHI - CHI should be replicating and validating results more: discuss
+
+## Week 3
+
+_Tuesday: Meaning of replication_, Jan 19
+
+- [Replication and theory development in organizational science: A critical realist perspective](https://www.jstor.org/stable/259353)
+- Context is Key for Reproducibility of Empirical Studies in Human-Computer Interaction
+- Beyond Advocacy: A Design Space for Replication-Related Studies
+
+Also interesting
+
+- Replication Studies: Not Just a Copy
+
+_Thursday: FAIR/CARE_, Jan 21
+
+(A subset of, tbd)
+
+- The FAIR Guiding Principles for scientific data management and stewardship
+- The CARE Principles for Indigenous Data Governance
+- Operationalizing the CaRE and FaIR Principles for Indigenous data futures
 
 ## Week 4
 
-_Tuesday_, Jan 26
+_Tuesday: Revolutions / Waves_, Jan 26
 
-- Structure of scientific revolutions, some chapters TBD
+- Structure of scientific revolutions, chapter 5 paradigms, chapter 7 theories, chapter 9 revolutions
+- The Three Paradigms of HCI
 
-_Thursday_, Jan 28
+Also interesting
 
-- Data feminism Chapter 1
-- Navigating Open Science as Early Career Feminist Researchers
+- Entanglement HCI
 
-## Week 5
-
-_Tuesday_, Feb 2
+_Thursday: Philosophy of (open) science_, Jan 28
 
 - Philosophy of science and the replicability crisis
 - Rethinking Reproducibility as a Criterion for Research Quality Leonelli
 
-_Thursday_, Feb 4
+## Week 5
 
-- [Revibing Code from Papers: Reimplementing HCI Artifacts](https://arxiv.org/abs/2608.00450v2)
-- [ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences](https://arxiv.org/abs/2602.11354)
+_Tuesday: Feminist Science_, Feb 2
+
+- Haraway Situated Knowledges
+- Entanglements (Akbaba et al.)
+
+_Thursday: Feminist (Open) Science_, Feb 4
+
+- Navigating Open Science as Early Career Feminist Researchers
+- Open Science From a Qualitative, Feminist Perspective: Epistemological Dogmas and a Call for Critical Examination
 
 ## Week 6
 
-_Tuesday_, Feb 9
+_Tuesday: Open Science + Qual_, Feb 9
 
+(Some subset of, tbd)
+
+- Open science for qualitative research
+- Rethinking Transparency and Rigor from a Qualitative Open Science Perspective
+- Open Science and the Three Cultures: Expanding Open Science to all Domains of Knowledge Creation
+- Replication is relevant to qualitative research
+- Is replication possible in qualitative research? A response to Makel et al. (2022)
+
+_Thursday: Ethics_, Feb 11
+
+- Closed Doors? Countering Marginalization through an Agenda for Ethical, Inclusive Research in Communication
+- Correll Ethical Dimensions
+
+# Spring Break
+
+No class
+
+## Week 7
+
+_Tuesday: AI + Open Science_, Feb 23
+
+- [Revibing Code from Papers: Reimplementing HCI Artifacts](https://arxiv.org/abs/2608.00450v2)
+- [Artificial Intelligence and Illusions of Understanding in Scientific Research](https://www.nature.com/articles/s41586-024-07146-0)
+
+Also interesting
+
+- [ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences](https://arxiv.org/abs/2602.11354)
 - The Systems Paper is Dead. Long Live the Systems Paper.
-- Artificial Intelligence and Illusions of Understanding in Scientific Research
 - The Last Human-Written Paper: Agent-Native Research Artifacts
 
-_Thursday_, Feb 11
+_Thursday: Synthetic Participants_, Feb 25
 
 - The Illusion of Artificial Inclusion
 - Simulacrum of stories: Examining large language models as qualitative research participants
@@ -115,62 +165,48 @@ Interesting additional context
 - Emulating aggregate human choice behavior and biases with GPT conversational agent
 - Evaluating Large Language Models in Generating Synthetic HCI Research Data: A Case Study
 
-# Spring Break
+## Week 8
 
-No class
+_Tuesday_ Mar 2
 
-## Week 7
+Project proposals / Individual meetings
 
-_Tuesday_, Feb 23
+_Thursday: Study Support_, Mar 4
 
 - [SweetPea: A standard language for factorial experimental design](https://link.springer.com/article/10.3758/s13428-021-01598-2)
 - [PLanet: Formalizing and Analyzing Assignment Procedures in the Design of Experiments](https://arxiv.org/pdf/2505.09094)
-- [Helical: A High Level Language Framework for Specifying Hypotheses and Experiments](https://par.nsf.gov/servlets/purl/10636038)
-
-_Thursday_, Feb 25
-
 - [Touchstone2: An Interactive Environment for Exploring Trade-offs in HCI Experiment Design](https://hal.science/hal-02127273/file/Touchstone2%20CHI19%20author's%20version.pdf)
-- [How Do Researchers Manage Visualization Experiment Stimuli?](https://arxiv.org/pdf/2607.26443)
 
-## Week 8
+Also worth looking at
 
-_Tuesday_, Mar 2
-
-- [Living Papers: A Language Toolkit for Augmented Scholarly Communication](https://idl.cs.washington.edu/files/2023-LivingPapers-UIST.pdf)
-- Jacquard Version control and provenance for empirical research
-
-Also interesting
-
-- https://distill.pub/2021/distill-hiatus/
-
-_Thursday_, Mar 4
-
-- HARK No More: On the Preregistration of CHI Experiments
-- Preregistration Is Hard, And Worthwhile. Trends in Cognitive Sciences. B. A. Nosek et al. (2019)
-- Is Preregistration Worthwhile?. Trends in Cognitive Sciences B. A. Nosek et al. (2019)
-
-Also interesting
-
-- Registered Reports A Method to Increase the Credibility of Published Results
+- [Helical: A High Level Language Framework for Specifying Hypotheses and Experiments](https://par.nsf.gov/servlets/purl/10636038)
 
 ## Week 9
 
-_Tuesday_, Mar 9
+_Tuesday: Positionality_, Mar 9
 
 - Exploring positionality in HCI: Perspectives, trends, and challenges
   (Andrew may be out)
 
-_Thursday_, Mar 11
+_Thursday: Pre-registration_, Mar 11
 
-- Considering Contributor Roles in Visualization and HCI Research
-- Authorship Versus Contributorship in Scientific Articles: Considering COPE Principles and the CRediT Taxonomy
+- HARK No More: On the Preregistration of CHI Experiments
+- Preregistration Is Hard, And Worthwhile. Trends in Cognitive Sciences.
+- Is Preregistration Worthwhile?. Trends in Cognitive Sciences
+
+Also interesting
+
+- Preregistering Qualitative Research
 
 ## Week 10
 
-_Tuesday_, Mar 16
-Project proposals
+_Tuesday: Multi-verses_, Mar 16
 
-_Thursday_, Mar 18
+- Increasing the Transparency of Research Papers with Explorable Multiverse Analyses
+- [What is a multiverse good for anyway?](https://www.psyarxiv.org/preprint/37g29/v1)
+  https://statmodeling.stat.columbia.edu/2026/02/12/what-a-multiverse-good-for-anyway/
+
+_Thursday: Citational Practices_, Mar 18
 
 - DORA's declaration; do the dora class if you have time
 - [Past, Present, and Future of Citation Practices in HCI](https://dl.acm.org/doi/full/10.1145/3706598.3713556)
@@ -178,28 +214,30 @@ _Thursday_, Mar 18
 
 ## Week 11
 
-_Tuesday_, Mar 23 [to adjust]
+_Tuesday: Infrastructure_, Mar 23
 
-- The FAIR Guiding Principles for scientific data management and stewardship
 - The Politics and Poetics of Infrastructure
-- Steps Toward an Ecology of Infrastructure
+- Troubling Collaboration: Matters of Care for Visualization Design Study
 
 Also
 
-- Troubling Collaboration: Matters of Care for Visualization Design Study
+- Steps Toward an Ecology of Infrastructure
 
-_Thursday_, Mar 25
+_Thursday: Open Communication of Science_, Mar 25
 
-- Increasing the Transparency of Research Papers with Explorable Multiverse Analyses
-- [What is a multiverse good for anyway?](https://www.psyarxiv.org/preprint/37g29/v1)
-  https://statmodeling.stat.columbia.edu/2026/02/12/what-a-multiverse-good-for-anyway/
+- [Living Papers: A Language Toolkit for Augmented Scholarly Communication](https://idl.cs.washington.edu/files/2023-LivingPapers-UIST.pdf)
+- [Jacquard Version control and provenance for empirical research](https://www.inkandswitch.com/jacquard/notebook/)
+
+Also interesting
+
+- https://distill.pub/2021/distill-hiatus/
 
 ## Week 12
 
-_Tuesday_, Mar 30
+_Tuesday: Contributor Roles_, Mar 30
 
-- Badges to Acknowledge Open Practices: A Simple, Low-Cost, Effective Method for Increasing Transparency
-- The State of Reproducibility Stamps for Visualization Research Papers
+- Considering Contributor Roles in Visualization and HCI Research
+- Authorship Versus Contributorship in Scientific Articles: Considering COPE Principles and the CRediT Taxonomy
 
 _Thursday_, Apr 1
 
@@ -207,8 +245,10 @@ _Thursday_, Apr 1
 
 ## Week 13
 
-_Tuesday_, Apr 6
-TBD
+_Tuesday: Badging_, Apr 6
+
+- Badges to Acknowledge Open Practices: A Simple, Low-Cost, Effective Method for Increasing Transparency
+- The State of Reproducibility Stamps for Visualization Research Papers
 
 _Thursday_, Apr 8
 TBD
@@ -233,13 +273,13 @@ The set of assignments in the class are still in flight, but generally it will h
 
 # Attendance
 
-This course is primarily discussion based
+This course is primarily discussion based and so, accordingly, students are expected to come to class and participate. To have your attendance counted you must come to class AND submit a reading response. You will get four excused absences to account for the trials and tribulations of life.
 
 # Policies
 
 Policies for this course and expectations of students will be in accordance with UBC policies (e.g., disability, inclusion) and expectations more generally. Here are listed some specific additional policies relevant to the course.
 
-Assignments operate on a soft/hard deadline schedule. Each assignment has a deadline, for which students should aim to submit the relevant work (soft deadline). However, each assignment may be submitted up to a week late with no penalty, after which no credit will be available (hard deadline). The exception to this policy is for readings which must be submitted by 7am before class.
+Assignments operate on a soft/hard deadline schedule. Each assignment has a deadline, for which students should aim to submit the relevant work (soft deadline). However, each assignment may be submitted up to a week late with no penalty, after which no credit will be available (hard deadline). The exception to this policy is for readings which must be submitted by 7am before class (so that I might read them on the bus).
 
 Cheating is taken very seriously and students must be careful not to collaborate on assignments unless otherwise noted. Submissions are routinely checked by the course staff for signs of unauthorized collaboration. A student found cheating may incur penalities up to failing the entire course. Note: self-plagiarism is plagiarism, turning in work completed in other courses is viewed as plagiarism.
 

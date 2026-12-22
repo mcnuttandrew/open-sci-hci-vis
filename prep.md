@@ -1,7 +1,17 @@
+# lost
+
 Repligogy
 How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation https://osf.io/x7n9h
 
 [We Reject the Use of Generative Artificial Intelligence for Reflexive Qualitative Research](https://journals.sagepub.com/doi/epub/10.1177/10778004251401851)
+
+Open science saves lives: lessons from the COVID-19 pandemic
+
+Threats of a Replication Crisis in Empirical Computer Science
+
+https://www.interconnects.ai/p/anthropics-guardrails-against-open
+
+- [How Do Researchers Manage Visualization Experiment Stimuli?](https://arxiv.org/pdf/2607.26443)
 
 # Open Science
 
@@ -23,7 +33,6 @@ Sorting things out
 
 Haraway's situated knowledges
 Derya’s entanglements,
-Troubling Collaboration: Matters of Care for Visualization Design Study
 Chunk of data feminism; possibly lauren's new book
 
 # Experimental Design Support
@@ -39,8 +48,8 @@ Underspecified human decision experiments considered harmful
 
 # Unsorted
 
-https://sfdora.org/
-The FAIR Guiding Principles for scientific data management and stewardship
+https://sfdora.org/ - Introduction to Responsible Research Assessment Course
+
 Transparency of CHI research artifacts: Results of a self-reported survey.
 The Science of Open (Communication) Science: Toward an Evidence-Driven Understanding of Quality Criteria in Communication Research
 Open-Science Guidance for Qualitative Research: An Empirically Validated Approach for De-Identifying Sensitive Narrative Data
@@ -58,6 +67,6 @@ The generalizability crisis
 
 # Skip
 
-# Sources
+# Sources / inspo
 
 https://idl.uw.edu/future-scholarly-communication/22au/
